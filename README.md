@@ -22,7 +22,7 @@ A free turn-based fantasy RPG that plays in the browser. **Book One: The Black S
 - Hero stories: Lyra, Ren, Suri and Vega each have a chapter of their own, and evolve at its end
 - The code was written with an AI coding agent. Every picture, voice, video clip and 3D model was made by AI models running on one laptop with built-in Intel graphics
 
-[Main page for all games](https://github.com/jeffrey2leong/Games) · [Book One repository](https://github.com/jeffrey2leong/Eclipse-Saga-Book-One) · [Book Two repository](https://github.com/jeffrey2leong/Eclipse-Saga-Book-Two) · [Wiki](https://github.com/jeffrey2leong/Games/wiki) · [How it was made](https://github.com/jeffrey2leong/Games/wiki/How-It-Was-Made)
+[Main page for all games](https://github.com/jeffrey2leong/Games) · [Book One repository](https://github.com/jeffrey2leong/Eclipse-Saga-Book-One) · [Book Two repository](https://github.com/jeffrey2leong/Eclipse-Saga-Book-Two) · [Wiki](https://github.com/jeffrey2leong/Games/wiki) · [How it was made](https://github.com/jeffrey2leong/Games/wiki/How-It-Is-Made)
 
 ## What I work on
 
