@@ -19,7 +19,7 @@ A free turn-based fantasy RPG that plays in the browser. **Book One: The Black S
 - Book One: a spoken story in four chapters, with towns and dungeons to walk through in 3D. Book Two: four lands across the sea, two new heroes and a ship
 - Battles with 3D heroes and monsters, quests, hunts, and a dragon to raise
 - Questions on cybersecurity, maths and science built into the adventure, and on AI from Book Two
-- New in v1.1 of both books: hero stories. Lyra, Ren, Suri and Vega each have a chapter of their own, and evolve at its end
+- Hero stories: Lyra, Ren, Suri and Vega each have a chapter of their own, and evolve at its end
 - The code was written with an AI coding agent. Every picture, voice, video clip and 3D model was made by AI models running on one laptop with built-in Intel graphics
 
 [Main page for all games](https://github.com/jeffrey2leong/Games) · [Book One repository](https://github.com/jeffrey2leong/Eclipse-Saga-Book-One) · [Book Two repository](https://github.com/jeffrey2leong/Eclipse-Saga-Book-Two) · [Wiki](https://github.com/jeffrey2leong/Games/wiki) · [How it was made](https://github.com/jeffrey2leong/Games/wiki/How-It-Was-Made)
