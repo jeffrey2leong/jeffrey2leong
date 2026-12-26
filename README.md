@@ -12,7 +12,7 @@ I work on the security of AI, so I want to use AI with my own hands, not only re
   <img src="https://raw.githubusercontent.com/jeffrey2leong/Eclipse-Saga-Book-One/main/docs/banner.png" alt="Eclipse Saga: a free turn-based RPG in the browser, built with AI" width="100%">
 </a>
 
-A free turn-based fantasy RPG that plays in the browser, told in three books. **Book One: The Black Sun (v1.2.1)**, **Book Two: The Four Dark Suns (v1.2.1)** and **Book Three: The Sixth Element (v1.0.1)** are out now. When one book ends, one click continues in the next with the same party.
+A free turn-based fantasy RPG that plays in the browser, told in three books. **Book One: The Black Sun (v1.2.2)**, **Book Two: The Four Dark Suns (v1.2.2)** and **Book Three: The Sixth Element (v1.0.2)** are out now. When one book ends, one click continues in the next with the same party.
 
 <a href="https://jeffrey2leong.github.io/Eclipse-Saga-Book-One/"><img src="https://img.shields.io/badge/PLAY-BOOK%20ONE-ffb300?style=for-the-badge" alt="Play Book One in your browser"></a> <a href="https://jeffrey2leong.github.io/Eclipse-Saga-Book-Two/"><img src="https://img.shields.io/badge/PLAY-BOOK%20TWO-ffb300?style=for-the-badge" alt="Play Book Two in your browser"></a> <a href="https://jeffrey2leong.github.io/Eclipse-Saga-Book-Three/"><img src="https://img.shields.io/badge/PLAY-BOOK%20THREE-ffb300?style=for-the-badge" alt="Play Book Three in your browser"></a>
 
