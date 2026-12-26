@@ -35,4 +35,4 @@ A free turn-based fantasy RPG that plays in the browser, told in three books. **
 
 ## Find me
 
-[LinkedIn](https://www.linkedin.com/in/jeffreyleong) · [About the author](https://github.com/jeffrey2leong/Games/wiki/About-the-Author)
+[LinkedIn](https://www.linkedin.com/in/jeffreyleong) · [About the author](https://github.com/jeffrey2leong/Games/wiki/About-the-Author) · [Reddit community](https://www.reddit.com/r/JeffreyLeongGames/)
